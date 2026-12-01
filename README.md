@@ -21,11 +21,11 @@
 ## Latest blog posts (🇩🇪 only)
 
 <!-- POST-LIST:START -->
+- [📸 Foto bei 51° N, 7° O](https://marcgoertz.de/2026/9641)
 - [📍 Checkin bei FLOYT Mobility GmbH](https://marcgoertz.de/2026/9636)
 - [Karnevalsprinz](https://marcgoertz.de/2026/karnevalsprinz)
 - [📍 Checkin bei Kliniken Maria Hilf](https://marcgoertz.de/2026/9638)
 - [📸 Foto bei 51° N, 6° O](https://marcgoertz.de/2026/9614)
-- [Schlechte Nachrichten kommen selten allein](https://marcgoertz.de/2026/schlechte-nachrichten-kommen-selten-allein)
 <!-- POST-LIST:END -->
 
 ## GitHub trophies
