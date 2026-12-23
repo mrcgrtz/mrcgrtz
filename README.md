@@ -21,11 +21,11 @@
 ## Latest blog posts (🇩🇪 only)
 
 <!-- POST-LIST:START -->
+- [Trailer zum Zelda-Film](https://marcgoertz.de/2026/trailer-zum-zelda-film)
 - [Nur noch wenige Tage](https://marcgoertz.de/2026/nur-noch-wenige-tage)
 - [🍺 Bier bei Zur Bahn – Die Gaststätte](https://marcgoertz.de/2026/9681)
 - [📍 Checkin bei WeWork](https://marcgoertz.de/2026/9687)
 - [📍 Checkin bei WeWork](https://marcgoertz.de/2026/9689)
-- [📸 Foto bei 51° N, 7° O](https://marcgoertz.de/2026/9641)
 <!-- POST-LIST:END -->
 
 ## GitHub trophies
