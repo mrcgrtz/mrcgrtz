@@ -21,11 +21,11 @@
 ## Latest blog posts (🇩🇪 only)
 
 <!-- POST-LIST:START -->
+- [📍 Checkin bei El Pimiento](https://marcgoertz.de/2026/9723)
 - [📍 Checkin bei MVZ Dental Center Gangelt](https://marcgoertz.de/2026/9721)
 - [Trailer zum Zelda-Film](https://marcgoertz.de/2026/trailer-zum-zelda-film)
 - [Nur noch wenige Tage](https://marcgoertz.de/2026/nur-noch-wenige-tage)
 - [🍺 Bier bei Zur Bahn – Die Gaststätte](https://marcgoertz.de/2026/9681)
-- [📍 Checkin bei WeWork](https://marcgoertz.de/2026/9687)
 <!-- POST-LIST:END -->
 
 ## GitHub trophies
