@@ -21,11 +21,11 @@
 ## Latest blog posts (🇩🇪 only)
 
 <!-- POST-LIST:START -->
+- [📍 Checkin bei Vue Cinema](https://marcgoertz.de/2026/9732)
 - [📍 Checkin bei Landgasthof Haus Lutgen](https://marcgoertz.de/2026/9728)
 - [📍 Checkin bei El Pimiento](https://marcgoertz.de/2026/9723)
 - [📍 Checkin bei MVZ Dental Center Gangelt](https://marcgoertz.de/2026/9721)
 - [Trailer zum Zelda-Film](https://marcgoertz.de/2026/trailer-zum-zelda-film)
-- [Nur noch wenige Tage](https://marcgoertz.de/2026/nur-noch-wenige-tage)
 <!-- POST-LIST:END -->
 
 ## GitHub trophies
